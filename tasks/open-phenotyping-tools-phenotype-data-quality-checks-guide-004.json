@@ -1,0 +1,29 @@
+{
+  "id": "open-phenotyping-tools-phenotype-data-quality-checks-guide-004",
+  "title": "Phenotype data quality checks guide",
+  "project": "open-phenotyping-tools",
+  "type": "code",
+  "lane": "donated",
+  "priority": "medium",
+  "domain": [
+    "agriculture",
+    "open-science",
+    "software"
+  ],
+  "riskTier": "medium",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "Clear, source-cited guidance on phenotype data quality checks is scattered; an open, plain-language guide helps.",
+  "objective": "Write a plain-language, source-cited guide to phenotype data quality checks.",
+  "acceptanceCriteria": [
+    "Covers phenotype data quality checks clearly and accurately",
+    "Cites >=2 authoritative open sources with links",
+    "CC-BY-4.0 header"
+  ],
+  "output": "deliverables/open-phenotyping-tools-phenotype-data-quality-checks-guide-004.md",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "MIT"
+}

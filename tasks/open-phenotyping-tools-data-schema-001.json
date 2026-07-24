@@ -1,0 +1,29 @@
+{
+  "id": "open-phenotyping-tools-data-schema-001",
+  "title": "Phenotype data schema + standard",
+  "project": "open-phenotyping-tools",
+  "type": "code",
+  "lane": "donated",
+  "priority": "high",
+  "domain": [
+    "agriculture",
+    "open-science",
+    "software"
+  ],
+  "riskTier": "medium",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "small",
+  "status": "open",
+  "context": "A shared schema underpins reuse.",
+  "objective": "Define an open plant-phenotype data schema (trait, method, units, conditions, source, license).",
+  "acceptanceCriteria": [
+    "Schema covers trait, method, units, conditions, and source",
+    "Includes a worked example",
+    "MIT header"
+  ],
+  "output": "deliverables/open-phenotyping-tools-data-schema-001.md",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "MIT"
+}

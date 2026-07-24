@@ -1,0 +1,29 @@
+{
+  "id": "open-phenotyping-tools-image-phenotyping-pipeline-003",
+  "title": "Image-based phenotyping pipeline (documented)",
+  "project": "open-phenotyping-tools",
+  "type": "code",
+  "lane": "donated",
+  "priority": "medium",
+  "domain": [
+    "agriculture",
+    "open-science",
+    "software"
+  ],
+  "riskTier": "medium",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "Image-derived traits are common but need reproducible methods.",
+  "objective": "Document a reproducible image-based phenotyping pipeline over open data: inputs, steps, outputs.",
+  "acceptanceCriteria": [
+    "Documented steps and run instructions",
+    "Uses open data with recorded license",
+    "MIT header + citations"
+  ],
+  "output": "deliverables/open-phenotyping-tools-image-phenotyping-pipeline-003.md",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "MIT"
+}

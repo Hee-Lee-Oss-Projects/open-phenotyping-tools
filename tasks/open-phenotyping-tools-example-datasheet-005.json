@@ -1,0 +1,29 @@
+{
+  "id": "open-phenotyping-tools-example-datasheet-005",
+  "title": "Datasheet: a public plant-phenotype dataset",
+  "project": "open-phenotyping-tools",
+  "type": "code",
+  "lane": "donated",
+  "priority": "medium",
+  "domain": [
+    "agriculture",
+    "open-science",
+    "software"
+  ],
+  "riskTier": "medium",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "Documenting a real dataset demonstrates the schema.",
+  "objective": "Write a datasheet for one public plant-phenotype dataset following the schema, with access and terms.",
+  "acceptanceCriteria": [
+    "Accurate contents, access, and terms",
+    "Follows the schema",
+    "MIT header + citation"
+  ],
+  "output": "deliverables/open-phenotyping-tools-example-datasheet-005.md",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "MIT"
+}
